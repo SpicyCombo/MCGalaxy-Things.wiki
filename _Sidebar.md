@@ -1,4 +1,3 @@
-![ClassiCube](http://media.indiedb.com/images/downloads/1/130/129137/classicube_larg.png)
 ### Wiki & Documentation
 
 * [Home](https://github.com/UnknownShadow200/ClassicalSharp/wiki)
