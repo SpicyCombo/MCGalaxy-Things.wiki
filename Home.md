@@ -1,1 +1,2 @@
 Welcome to the DiscordSRV3 wiki!
+Here you will see the steps you will have to do in order to setup the DiscordSRV3 plugin. Please note that the plugin is still in early alpha, so some features may not work properly as it should. DM me on Discord at SpicyCombo#1665 if you need additional help.
