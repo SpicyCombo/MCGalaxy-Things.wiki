@@ -1,1 +1,1 @@
-Made by SpicyCombo, licensed under MIT
+Made by SpicyCombo, [licensed under MIT](https://github.com/SpicyCombo/MCGalaxy-Things/blob/main/LICENSE)
