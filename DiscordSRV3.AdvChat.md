@@ -3,7 +3,7 @@
 DiscordSRV3.AdvChat is a plugin that sends chat from in-game to Discord. Without the hassle of having it being cycled as in-game > IRC > Discord! Since the plugin is still really new, so please send all the errors to me on Discord at SpicyCombo#1665 so I can fix them.
 
 ## Setup
-In order to setup the plugin, you need to download DiscordSRV3.AdvChat and then put the file in the "plugins" folder at where MCGalaxy lives. Then, you will need to configure the followed lines below:
+In order to setup the plugin, you need to download DiscordSRV3.AdvChat.cs and then put the file in the "plugins" folder at where MCGalaxy lives. Then, you will need to configure the followed lines below:
 
 **line 182** - Configure your Guild ID, Text Channel ID, example should be like `_client.GetGuild(1234567890).GetTextChannel(1234567890).SendMessageAsync(socketmessage);`
 
