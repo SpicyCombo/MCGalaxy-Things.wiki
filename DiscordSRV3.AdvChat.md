@@ -9,6 +9,7 @@ I actually have some unique features :D and somethings on to do list of course.
 ✔ Console Chat
 ✔ Player joining a game mode message
 ✔ Player AFK and un-AFK message
+✔ Plugin startup / shutdown message
 ✔ Character replacing "i.e. if you have a in-game character indicated as a emote or something"
 ❌ Player names and ranks in .who
 ❌ IRC chat messages
