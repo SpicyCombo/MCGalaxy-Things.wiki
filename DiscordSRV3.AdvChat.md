@@ -45,4 +45,4 @@ Then, download everything from the uploads/Discord.Net folder, then put them at 
 
 Now, after you have finished all the steps, type command `/plugin compile DiscordSRV3.AdvChat` and `/plugin load DiscordSRV3.AdvChat`, the server would crash but don't worry! And after the server restarts, type command `/plugin load DiscordSRV3.AdvChat` and then your bot should be online at ready to go!
 ### Windows
-You'll need to configure all the fields as said above, but you might see error CS1056. To fix that, you need to download Microsoft.Net.Compilers in order to compile. Check it out here: https://www.microsoft.com/en-us/download/details.aspx?id=53345
+You'll need to download and configure DiscordSRV3.AdvChatWindows.cs instead, and configure the same fields listed above.
