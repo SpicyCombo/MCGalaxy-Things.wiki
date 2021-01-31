@@ -17,6 +17,10 @@ I actually have some unique features :D and somethings on to do list of course.
 ## Setup
 In order to setup the plugin, you need to download DiscordSRV3.AdvChat.cs and then put the file in the "plugins" folder at where MCGalaxy lives. Then, you will need to configure the followed lines below:
 
+**line 31** - Configure plugin startup message when connected to Discord.
+
+**line 32** 
+
 **line 182** - Configure your Guild ID, Text Channel ID, example should be like `_client.GetGuild(1234567890).GetTextChannel(1234567890).SendMessageAsync(socketmessage);`
 
 **line 188** - Configure your bot's token. Get your bot token from https://discord.com/developers
