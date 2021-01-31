@@ -24,6 +24,6 @@ In order to setup the plugin, you need to download DiscordSRV3.AdvChat.cs and th
 
 **anywhere below line 266 and line 341** - Configure characters from in-game and replace it with an custom character / emote
 
-Then, download `Discord.Net.Core.dll` and `Discord.Net.Websocket.dll`, then put them at where MCGalaxy lives.
+Then, download everything from the uploads/Discord.Net folder, then put them at where MCGalaxy lives.
 
-Now, after you have finished all the steps, type command `/plugin compile DiscordSRV3.AdvChat` and `/plugin load DiscordSRV3.AdvChat`, then your bot should be online at ready to go!
+Now, after you have finished all the steps, type command `/plugin compile DiscordSRV3.AdvChat` and `/plugin load DiscordSRV3.AdvChat`, the server would crash but don't worry! And after the server restarts, type command `/plugin load DiscordSRV3.AdvChat` and then your bot should be online at ready to go!
