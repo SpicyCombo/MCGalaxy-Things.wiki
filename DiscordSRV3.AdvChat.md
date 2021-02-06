@@ -5,6 +5,7 @@ UnknownShadow200, Revenor
 ## Welcome
 DiscordSRV3.AdvChat is a plugin that sends chat from in-game to Discord. Without the hassle of having it being cycled as in-game > IRC > Discord! Since the plugin is still really new, so please send all the errors to me on Discord at SpicyCombo#1665 so I can fix them.
 I actually have some unique features :D and somethings on to do list of course.
+##
 ![Example](https://raw.githubusercontent.com/SpicyCombo/MCGalaxy-Things/main/uploads/content/discordsrvexample.png)
 
 ## Features
