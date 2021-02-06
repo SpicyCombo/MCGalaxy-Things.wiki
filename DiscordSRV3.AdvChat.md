@@ -5,18 +5,19 @@ UnknownShadow200, Revenor
 ## Welcome
 DiscordSRV3.AdvChat is a plugin that sends chat from in-game to Discord. Without the hassle of having it being cycled as in-game > IRC > Discord! Since the plugin is still really new, so please send all the errors to me on Discord at SpicyCombo#1665 so I can fix them.
 I actually have some unique features :D and somethings on to do list of course.
-
 ![Example](https://raw.githubusercontent.com/SpicyCombo/MCGalaxy-Things/main/uploads/content/discordsrvexample.png)
-✔ Playing with ? players status
-✔ Embed `.who` command
-✔ Player names in bold
-✔ Console Chat
-✔ Player joining a game mode message
-✔ Player AFK and un-AFK message
-✔ Plugin startup / shutdown message
-✔ Character replacing "i.e. if you have a in-game character indicated as a emote or something"
-❌ Player names and ranks in .who
-❌ IRC chat messages
+
+## Features
+* ✔ Playing with ? players status
+* ✔ Embed `.who` command
+* ✔ Player names in bold
+* ✔ Console Chat
+* ✔ Player joining a game mode message
+* ✔ Player AFK and un-AFK message
+* ✔ Plugin startup / shutdown message
+* ✔ Character replacing "i.e. if you have a in-game character indicated as a emote or something"
+* ❌ Player names and ranks in .who
+* ❌ IRC chat messages
 
 ## Setup
 ### Mono runtime, Linux
